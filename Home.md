@@ -27,6 +27,9 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+![image](https://github.com/SandraDz/Sandra-repository/blob/main/360_F_177476718_VWfYMWCzK32bfPI308wZljGHvAUYSJcn.jpg)
+
+
 ## Heading 2
 
 ### This is a long title for a place to link to.
