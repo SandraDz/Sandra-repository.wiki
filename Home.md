@@ -1,5 +1,7 @@
 # Heading 1
 
+Here is my text.
+
 | **Information type** | **Description** |
  --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
