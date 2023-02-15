@@ -3,6 +3,20 @@
 2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
 
 
+Here comes my text. The next one is a set of steps:
+1. Step 1.
+2. Step 2....
+
+* 1. 1. 1. 
+1. 
+1. 
+
+> text for a quote 
+
+| col1 | col2| col3 |
+--- | --- | ---
+
+
 # Heading 1
 
 Here is my text.
