@@ -1,9 +1,10 @@
-# Concept: What is Google Translator Sesktop App?
+# Concept: What is Google Translator Desktop App?
 **Google Translator Desktop App** is free multilingual neural machine translation service developed by Google, to translate text and websites from one language into another.
 
 ## Tasks:
 ### How to translate the text?
 1) open Google Translator Desktop App
+![image](https://github.com/SandraDz/Sandra-repository/blob/main/360_F_177476718_VWfYMWCzK32bfPI308wZljGHvAUYSJcn.jpg)
 2) type the text into the input section you want to translate 
 3) choose the language you want the text to be translated
 4) now, you can copy the translated text from the output section
