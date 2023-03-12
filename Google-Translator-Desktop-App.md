@@ -4,20 +4,32 @@
 ## Tasks:
 ### How to translate the text?
 1) open Google Translator Desktop App
-![image](https://github.com/SandraDz/Sandra-repository/blob/main/360_F_177476718_VWfYMWCzK32bfPI308wZljGHvAUYSJcn.jpg)
-2) type the text into the input section you want to translate 
-3) choose the language you want the text to be translated
-4) now, you can copy the translated text from the output section
+2) choose the language you want the text to be translated
+3) in the input section enter the text you want to translate 
+4) now, you can use the translated text from the output section
 
-#### How to translate the text from the document in your computer?
+#### How to translate the text from the document?
 1) open Google Translator Desktop App
-2) in the upper part of the screen click **Documents**
-3) click the button **Browse your computer**
-4) choose the document from your computer you want to translate
-5) download the translated document
+2) choose the language you want the text to be translated
+3) Click **Documents** in the upper part of the screen
+4) click the button **Browse your computer**
+5) Choose the document you wish to translate from your computer.
+6) download the translated document
 
 ##### How to translate the text from the website?
 1) open Google Translator Desktop App
-2) in the upper part of the screen click **Websites**
-3) in the column **Website** insert the link of the page you want to translate
-4) now, you can use the transalted page
+2) choose the language you want the text to be translated
+3) click **Websites** in the upper part of the screen 
+4) in the section **Website** insert link of the page you wish to translate
+5) now, you can use the transalted page
+
+##### How to translate the text from the picture?
+1) open Google Translator Desktop App
+2) choose the language you want the text to be translated
+3) Click **Images** in the upper part of the screen
+4) click the button **Browse your computer**
+5) Choose the image you wish to translate from your computer.
+6) now, you can download the translated image
+  
+ 
+
