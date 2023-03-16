@@ -3,6 +3,7 @@
 
 ## Tasks:
 ### How to translate the text?
+
 1) open Google Translator Desktop App
 2) choose the language you want the text to be translated
 3) in the input section enter the text you want to translate 
