@@ -12,7 +12,7 @@
 
 2. Choose the language you want the text to be translated
 3. In the _input section_ enter the text you want to translate 
-4. Now, you can use the translated text from the output section
+4. Now, you can use the translated text from the _output section_
 
 ## How to translate the text from the document?
 1. Open **Google Translator Desktop App**
@@ -27,7 +27,7 @@
 2. Choose the language you want the text to be translated
 3. Click **Websites** in the upper part of the screen 
 4. In the section **Website** insert link of the page you wish to translate
-5. Now, you can use the transalted page
+5. Now, you can use the translated page
 
 ## How to translate the text from the picture?
 1. Open **Google Translator Desktop App**
