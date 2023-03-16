@@ -5,9 +5,9 @@
 ## How to translate the text?
 
 1. Open **Google Translator Desktop App**
-<div class="pull-left">
-     <![image](https://github.com/SandraDz/Sandra-repository/blob/main/2023-03-16_16-41-44.png)>
-     </a>
+<div align="left">
+     <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-03-16_16-41-44.png">
+      </a>
 </div>
 
 2. Choose the language you want the text to be translated
@@ -37,5 +37,10 @@
 5. Choose the image you wish to translate from your computer
 6. Now, you can download the translated image
   
- 
+# Reference:
+## Components of Google Translator Desktop App
+<div align="left">
+         <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-03-16_16-41-45.png">
+      </a>
+</div>
 
