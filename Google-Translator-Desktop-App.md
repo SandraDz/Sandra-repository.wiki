@@ -40,7 +40,7 @@
 # Reference:
 ## Components of Google Translator Desktop App
 <div align="left">
-         <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-03-16_16-41-45.png">
+         <img src="https://github.com/SandraDz/Sandra-repository/blob/main/46.png">
       </a>
 </div>
 
