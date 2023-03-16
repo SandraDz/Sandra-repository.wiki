@@ -5,6 +5,10 @@
 ## How to translate the text?
 
 1) open Google Translator Desktop App
+<div class="pull-left">
+     <![image](https://github.com/SandraDz/Sandra-repository/blob/main/2023-03-16_16-41-44.png)>
+     </a>
+</div>
 
 2) choose the language you want the text to be translated
 3) in the input section enter the text you want to translate 
