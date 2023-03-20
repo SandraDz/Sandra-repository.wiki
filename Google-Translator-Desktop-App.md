@@ -6,7 +6,7 @@
 
 1. Open **Google Translator Desktop App**.
 <div align="left">
-     <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-03-16_16-41-44.png">
+     <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-03-20_10-15-28.png">
       </a>
 </div>
 
