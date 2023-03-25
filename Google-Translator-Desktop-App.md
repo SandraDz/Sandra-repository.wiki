@@ -5,17 +5,18 @@
 ## What are the methods of text translation?
 
 **There are several options for input methods:**
-1. By voice
-2. By keyboard
-3. By DVORAK keyboard
-4. Handwriting
-5. Uploading
+*  by voice,
+*  by keyboard,
+*  by DVORAK keyboard,
+*  handwriting,
+*  uploading
 
 ## What are the ways of using the translated text?
-1. Save translation
-2. Copy translation
-3. Rate the translation
-4. Share the translation
+The translated text can be used in a variety of ways:
+*  save the translation,
+*  copy the translation,
+*  rate the translation,
+*  share the translation
 
 ## Tasks:
 ## How to translate the text? 
