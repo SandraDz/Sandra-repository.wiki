@@ -1,6 +1,9 @@
-# Instructions for the Google Translator Desktop App 
+# Google Translator Desktop App Guide
 ## What is the Google Translator Desktop App?
 **Google Translator Desktop App** is free multilingual neural machine translation service developed by Google, to translate text and websites from one language into another.
+After reading this document you will know how to:....
+
+***
 
 ## What are the methods of text translation?
 
@@ -42,14 +45,16 @@ The translated text can be used in a variety of ways:
 ## How to translate the text from the website?
 1. Open **Google Translator Desktop App**.
 2. Choose the language into which you want the text translated.
-3. Click **Websites** in the upper part of the screen. 
-4. In the section **Website** insert link of the page you wish to translate.
+3. Click **Websites** tab in the upper part of the screen. 
+4. In the section **Website** tab insert link of the page you wish to translate.
 5. Use the translated website at this point.
 
-## How to translate the text from the picture?
+## How to translate the text from the image
+***
+?
 1. Open **Google Translator Desktop App**.
 2. Choose the language you want the text to be translated.
-3. Click **Images** in the upper part of the screen.
+3. Click **Images** tab in the upper part of the screen.
 4. Click the button **Browse your computer**.
 5. From your computer, select the image you want to translate.
 6. Now, you can download the translated image.
