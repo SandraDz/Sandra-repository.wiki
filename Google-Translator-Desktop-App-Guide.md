@@ -1,8 +1,8 @@
 # Google Translator Desktop App Guide
 ## What is the Google Translator Desktop App?
 **Google Translator Desktop App** is free multilingual neural machine translation service developed by Google, to translate text and websites from one language into another.
-After reading this document you will know how to:....
 
+After reading this document you will learn all the ways of providing the input text to be translated to the desired language. As a result, after following the steps in this guide you will receive translated output text.
 ***
 
 ## What are the methods of text translation?
@@ -34,7 +34,23 @@ The translated text can be used in a variety of ways:
 3. In the _input section_ enter the text you want to translate.
 4. The translated text from the _output section_ is now available for usage.
 
-## How to translate the text from the document?
+```!This translating tool has a 5000 character limit - after entering the input text, if you need to translate more than 5000 characters, it will be split into two or more parts accordingly.```
+
+
+For example, if your text has 25 thousand of characters it will be split into five tabs. 
+
+## How to translate the text from the images?
+
+1. Open **Google Translator Desktop App**.
+2. Choose the language you want the text to be translated.
+3. Click **Images** tab in the upper part of the screen.
+4. Click the button **Browse your computer**.
+5. From your computer, select the image you want to translate.
+6. Now, you can download the translated image.
+
+```The input document must have .jpg, .jpeg, or .png format```
+
+## How to translate the text from the documents?
 1. Open **Google Translator Desktop App**.
 2. Choose the language you want the text to be translated.
 3. Click **Documents** in the upper part of the screen.
@@ -42,25 +58,20 @@ The translated text can be used in a variety of ways:
 5. Choose the document you wish to translate from your computer.
 6. Download the translated document.
 
-## How to translate the text from the website?
+```The input document must have .docx, .pdf, .pptx, or .xlsx. format```
+
+## How to translate the text from the websites?
 1. Open **Google Translator Desktop App**.
 2. Choose the language into which you want the text translated.
 3. Click **Websites** tab in the upper part of the screen. 
 4. In the section **Website** tab insert link of the page you wish to translate.
 5. Use the translated website at this point.
 
-## How to translate the text from the image
-***
-?
-1. Open **Google Translator Desktop App**.
-2. Choose the language you want the text to be translated.
-3. Click **Images** tab in the upper part of the screen.
-4. Click the button **Browse your computer**.
-5. From your computer, select the image you want to translate.
-6. Now, you can download the translated image.
+```! URL address of the website containing the input text must be valid. If you enter the invalid URL the error message will appear and the translation will not be possible.```
   
 # Reference:
 ## Components of Google Translator Desktop App
+
 <div align="left">
          <img src="https://github.com/SandraDz/Sandra-repository/blob/main/46.png">
       </a>
