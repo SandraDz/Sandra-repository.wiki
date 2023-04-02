@@ -58,11 +58,11 @@ For example, if your text has 25 thousand of characters it will be split into fi
 ## How to translate the text from the documents?
 1. Open **Google Translator Desktop App**.
 <div align="left">
-     <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-03-27_15-31-48.png
-2. Choose the language you want the text to be translated.">
+     <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-03-27_15-31-48.png">
       </a>
 </div>
 
+2. Choose the language you want the text to be translated.
 3. Click **Documents** in the upper part of the screen.
 4. Click the button **Browse your computer**.
 5. Choose the document you wish to translate from your computer.
