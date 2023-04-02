@@ -72,6 +72,11 @@ For example, if your text has 25 thousand of characters it will be split into fi
 
 ## How to translate the text from the websites?
 1. Open **Google Translator Desktop App**.
+<div align="left">
+     <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-04-02_14-11-49.png">
+      </a>
+</div>
+
 2. Choose the language into which you want the text translated.
 3. Click **Websites** tab in the upper part of the screen. 
 4. In the section **Website** tab insert link of the page you wish to translate.
