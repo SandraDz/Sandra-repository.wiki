@@ -2,7 +2,7 @@
 ## What is the Google Translator Desktop App?
 **Google Translator Desktop App** is free multilingual neural machine translation service developed by Google, to translate text and websites from one language into another.
 
-After reading this document you will learn all the ways of providing the input text to be translated to the desired language. As a result, after following the steps in this guide you will receive translated output text.
+_After reading this document you will learn all the ways of providing the input text to be translated to the desired language. As a result, after following the steps in this guide you will receive translated output text._
 ***
 
 ## What are the methods of text translation?
