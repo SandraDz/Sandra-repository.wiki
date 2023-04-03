@@ -13,6 +13,10 @@ _After reading this document you will learn all the ways of providing the input 
 *  by DVORAK keyboard,
 *  handwriting,
 *  uploading
+<div align="left">
+     <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-04-03_12-28-14.png">
+      </a>
+</div>
 
 ## What are the ways of using the translated text?
 The translated text can be used in a variety of ways:
