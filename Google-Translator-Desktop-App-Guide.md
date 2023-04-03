@@ -103,7 +103,7 @@ For example, if your text has 25 thousand of characters it will be split into fi
       </a>
 </div>
 
-#Summary:
+# Summary:
 Thanks to Google Translator Desktop App any language speaker can find the solution to a multiple language issues. As of April 2023, Google Translate supports 133 languages at various levels, and as of April 2016, claimed over 500 million total users, with more than 100 billion words translated daily, after the company stated in May 2013 that it served over 200 million people daily.
 
 
