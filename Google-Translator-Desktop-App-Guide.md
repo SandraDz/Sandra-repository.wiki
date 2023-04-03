@@ -30,6 +30,8 @@ _After reading this document you will learn all the ways of providing the input 
       </a>
 </div>
 
+```!Save button has a 300 characters limit - if you want to save the output text with more than 300 characters - it will not be saved```
+
 ## Tasks:
 ## How to translate the text? 
 
