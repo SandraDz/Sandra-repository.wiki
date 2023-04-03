@@ -25,6 +25,10 @@ _After reading this document you will learn all the ways of providing the input 
 *  rate the translation,
 *  share the translation,
 *  listen to the translation
+<div align="left">
+     <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-04-03_12-57-24.png">
+      </a>
+</div>
 
 ## Tasks:
 ## How to translate the text? 
