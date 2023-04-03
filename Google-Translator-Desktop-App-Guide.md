@@ -19,11 +19,12 @@ _After reading this document you will learn all the ways of providing the input 
 </div>
 
 ## What are the ways of using the translated text?
-The translated text can be used in a variety of ways:
+**The translated text can be used in a variety of ways:**
 *  save the translation,
 *  copy the translation,
 *  rate the translation,
-*  share the translation
+*  share the translation,
+*  listen to the translation
 
 ## Tasks:
 ## How to translate the text? 
