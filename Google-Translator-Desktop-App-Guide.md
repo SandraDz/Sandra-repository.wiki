@@ -45,7 +45,7 @@ _After reading this document you will learn all the ways of providing the input 
 3. In the _input section_ enter the text you want to translate.
 4. The translated text from the _output section_ is now available for usage.
 
-```This translating tool has a 5000 character limit - after entering the input text, if you need to translate more than 5000 characters, it will be split into two or more parts accordingly.For example, if your text has 25 thousand of characters it will be split into five tabs.```
+```This translating tool has a 5000 character limit - after entering the input text, if you need to translate more than 5000 characters, it will be split into two or more parts accordingly. For example, if your text has 25 thousand of characters it will be split into five tabs.```
 
 ## How to translate the text from the images?
 
