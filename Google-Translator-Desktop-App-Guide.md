@@ -87,7 +87,7 @@ _After reading this document you will learn all the ways of providing the input 
 
 2. Choose the language into which you want the text translated.
 3. Click **Websites** tab in the upper part of the screen. 
-4. In the section **Website** tab insert link of the page you wish to translate.
+4. In the section **Websites** tab insert link of the page you wish to translate.
 5. Use the translated website at this point.
 
 ```URL address of the website containing the input text must be valid. If you enter the invalid URL the error message will appear and the translation will not be possible.```
