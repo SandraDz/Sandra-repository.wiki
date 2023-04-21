@@ -11,7 +11,7 @@ _After reading this document you will learn all the ways of providing the input 
 1.  by voice,
 2.  by keyboard,
 3.  by DVORAK keyboard,
-4.  handwriting,
+4.  handwriting
 
 <div align="left">
      <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-04-03_12-28-14.png">
