@@ -8,11 +8,11 @@ _After reading this document you will learn all the ways of providing the input 
 ## What are the methods of text translation?
 
 **There are several options for input methods:**
-*  by voice,
-*  by keyboard,
-*  by DVORAK keyboard,
-*  handwriting,
-*  uploading
+1.  by voice,
+2.  by keyboard,
+3.  by DVORAK keyboard,
+4.  handwriting,
+
 <div align="left">
      <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-04-03_12-28-14.png">
       </a>
@@ -20,17 +20,17 @@ _After reading this document you will learn all the ways of providing the input 
 
 ## What are the ways of using the translated text?
 **The translated text can be used in a variety of ways:**
-*  save the translation,
-*  copy the translation,
-*  rate the translation,
-*  share the translation,
-*  listen to the translation
+1.  save the translation,
+2.  copy the translation,
+3.  rate the translation,
+4.  share the translation,
+5.  listen to the translation
 <div align="left">
      <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-04-03_12-57-24.png">
       </a>
 </div>
 
-```!Save button has a 300 characters limit - if you want to save the output text with more than 300 characters - it will not be saved```
+```Save button has a 300 characters limit - if you want to save the output text with more than 300 characters - it will not be saved```
 
 ## Tasks:
 ## How to translate the text? 
@@ -45,10 +45,7 @@ _After reading this document you will learn all the ways of providing the input 
 3. In the _input section_ enter the text you want to translate.
 4. The translated text from the _output section_ is now available for usage.
 
-```!This translating tool has a 5000 character limit - after entering the input text, if you need to translate more than 5000 characters, it will be split into two or more parts accordingly.```
-
-
-For example, if your text has 25 thousand of characters it will be split into five tabs. 
+```This translating tool has a 5000 character limit - after entering the input text, if you need to translate more than 5000 characters, it will be split into two or more parts accordingly.For example, if your text has 25 thousand of characters it will be split into five tabs.```
 
 ## How to translate the text from the images?
 
@@ -93,7 +90,7 @@ For example, if your text has 25 thousand of characters it will be split into fi
 4. In the section **Website** tab insert link of the page you wish to translate.
 5. Use the translated website at this point.
 
-```! URL address of the website containing the input text must be valid. If you enter the invalid URL the error message will appear and the translation will not be possible.```
+```URL address of the website containing the input text must be valid. If you enter the invalid URL the error message will appear and the translation will not be possible.```
   
 # Reference:
 ## Components of Google Translator Desktop App
