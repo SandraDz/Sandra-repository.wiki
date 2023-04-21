@@ -74,7 +74,7 @@ _After reading this document you will learn all the ways of providing the input 
 3. Click **Documents** in the upper part of the screen.
 4. Click the button **Browse your computer**.
 5. Choose the document you wish to translate from your computer.
-6. Download the translated document.
+6. Now, you can download the translated document.
 
 ```The input document must have .docx, .pdf, .pptx, or .xlsx. format```
 
