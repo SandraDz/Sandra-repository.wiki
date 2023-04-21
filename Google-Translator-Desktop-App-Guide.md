@@ -96,7 +96,7 @@ _After reading this document you will learn all the ways of providing the input 
 ## Components of Google Translator Desktop App
 
 <div align="left">
-         <img src="https://github.com/SandraDz/Sandra-repository/blob/main/46.png">
+         <img src="https://github.com/SandraDz/Sandra-repository/blob/main/2023-04-21_11-48-31.png">
       </a>
 </div>
 
