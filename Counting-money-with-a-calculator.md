@@ -1,6 +1,6 @@
 # What is the Calculator App?
 
-**Calculator** provides any mathematical calculations in a designed app. 
+**Calculator** provides any mathematical calculations which can help you to solve any mathematical problems.
 
 # How to sum up the numbers in the Calculator?
 1) Open the Calculator App;
